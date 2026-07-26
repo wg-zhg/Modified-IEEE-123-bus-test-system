@@ -1,4 +1,4 @@
-Modified-IEEE-123-bus-test-system
+
 A modified IEEE 123-bus test system modeled in OpenDSS.
 
 1. The line configurations were replaced with their transposed equivalents. Configuration 12, characterized by a high resistance-to-reactance ratio, was used to obtain the symmetric impedance matrix for the original three-phase line sections, while Configurations 7-11 were used to obtain the symmetric impedance matrix for the original two-phase and single-phase line sections.
