@@ -597,23 +597,23 @@ New InvControl.InvPVCtr4 DERlist=[PVSystem.PV60  PVSystem.PV61  PVSystem.PV63  P
 
 New InvControl.InvPVCtr5 DERlist=[PVSystem.PV18  PVSystem.PV20  PVSystem.PV21  PVSystem.PV22  PVSystem.PV23]
 ~   mode=VOLTVAR voltage_curvex_ref=rated vvc_curve=VoltVarCurve2  RefReactivePower=VARMAX
-~ VarChangeTolerance=0.000001 VoltageChangeTolerance=0.0000001
+~ VarChangeTolerance=0.000001 VoltageChangeTolerance=0.000001
 
 New InvControl.InvPVCtr6 DERlist=[PVSystem.PV26  PVSystem.PV27  PVSystem.PV28  PVSystem.PV29  PVSystem.PV32  PVSystem.PV250]
 ~   mode=VOLTVAR voltage_curvex_ref=rated vvc_curve=VoltVarCurve1  RefReactivePower=VARMAX
-~ VarChangeTolerance=0.000001 VoltageChangeTolerance=0.0000001
+~ VarChangeTolerance=0.000001 VoltageChangeTolerance=0.000001
 
 New InvControl.InvPVCtr7 DERlist=[PVSystem.PV105  PVSystem.PV107  PVSystem.PV108  PVSystem.PV110  PVSystem.PV112  PVSystem.PV113]
 ~   mode=VOLTVAR voltage_curvex_ref=rated vvc_curve=VoltVarCurve1  RefReactivePower=VARMAX
-~ VarChangeTolerance=0.000001 VoltageChangeTolerance=0.0000001
+~ VarChangeTolerance=0.000001 VoltageChangeTolerance=0.000001
 
 New InvControl.InvPVCtr8 DERlist=[PVSystem.PV80  PVSystem.PV82  PVSystem.PV83  PVSystem.PV85]
 ~   mode=VOLTVAR voltage_curvex_ref=rated vvc_curve=VoltVarCurve2  RefReactivePower=VARMAX
-~ VarChangeTolerance=0.000001 VoltageChangeTolerance=0.0000001
+~ VarChangeTolerance=0.000001 VoltageChangeTolerance=0.000001
 
 New InvControl.InvPVCtr9 DERlist=[PVSystem.PV69  PVSystem.PV73  PVSystem.PV74  PVSystem.PV75  PVSystem.PV76  PVSystem.PV77  PVSystem.PV79  PVSystem.PV87  PVSystem.PV89  PVSystem.PV90  PVSystem.PV92  PVSystem.PV93  PVSystem.PV95  PVSystem.PV96]
 ~   mode=VOLTVAR voltage_curvex_ref=rated vvc_curve=VoltVarCurve1  RefReactivePower=VARMAX
-~ VarChangeTolerance=0.000001 VoltageChangeTolerance=0.0000001
+~ VarChangeTolerance=0.000001 VoltageChangeTolerance=0.000001
 
 
 
